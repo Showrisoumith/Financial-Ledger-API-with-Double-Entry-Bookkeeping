@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+# For database interaction
+sqlalchemy
+alembic
+psycopg2-binary 
+pydantic
